@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div>
+      <% tasks.forEach(task=> { %>
+      <div>
+        <div>
+          <span
+            ><strong>Task Name: </strong>
+            <%= task.name %>
+          </span>
+        </div>
+        <div>
+          <span
+            ><strong>Task Desc: </strong>
+            <%= task.desc %>
+          </span>
+        </div>
+        <div>
+          <span
+            ><strong>Status: </strong>
+            <%= task.status %>
+          </span>
+        </div>
+        <div>
+          <span
+            ><strong>Date: </strong>
+            <%= task.date %>
+          </span>
+        </div>
+        <button onclick="removeTask(<%= task.id %>)">Delete</button>
+        <button
+          data-task="<%= task.name %>"
+          data-desc="<%= task.desc %>"
+          data-id="<%= task.id %>"
+          onclick="updateTask(event, this)"
+        >
+          Update
+        </button>
+        <% if (task.status !=="Done" ){%>
+        <button
+          data-id="<%= task.id %>"
+          data-status="<%= task.status  %>"
+          onclick="changeStatus(event, this)"
+        >
+          Mark as <%= task.status==="todo" ? "In progress" : "Done" %>
+        </button>
+        <% } %>
+      </div>
+      <% }); %>
+    </div>
+    <div>
+      <span><a href="/new-task">Add tasks here</a></span>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

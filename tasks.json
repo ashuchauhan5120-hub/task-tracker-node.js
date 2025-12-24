@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1766554220027,
+    "name": "go to work",
+    "desc": "every day",
+    "status": "todo",
+    "date": "2025-12-24T05:30:20.027Z",
+    "createdAt": 1766554220027
+  },
+  {
+    "id": 1766554227588,
+    "name": "do push ups",
+    "desc": "every day",
+    "status": "todo",
+    "date": "2025-12-24T05:30:27.588Z",
+    "createdAt": 1766554227588
+  },
+  {
+    "id": 1766554233462,
+    "name": "holiday",
+    "desc": "no homework",
+    "status": "todo",
+    "date": "2025-12-24T05:30:33.462Z",
+    "createdAt": 1766554233462
+  },
+  {
+    "id": 1766554240718,
+    "name": "some coding stuff",
+    "desc": "every day",
+    "status": "todo",
+    "date": "2025-12-24T05:30:40.718Z",
+    "createdAt": 1766554240718
+  }
+]
